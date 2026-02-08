@@ -1,0 +1,78 @@
+.dashboard-container {
+    padding-bottom: var(--space-xl);
+}
+
+.dashboard-header {
+    margin-bottom: var(--space-lg);
+}
+
+.dashboard-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.dashboard-subtitle {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.charts-grid-row {
+    display: flex;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-lg);
+}
+
+.chart-col-lg {
+    flex: 2;
+    min-width: 0;
+    /* Prevent flex item from overflowing */
+}
+
+.chart-col-sm {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Recharts container fix override */
+.chart-card {
+    margin-top: 0;
+    /* Reset margin from component level if needed, controlled by grid gap here */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-container {
+    flex: 1;
+    min-height: 300px;
+}
+
+.activity-card {
+    margin-top: 0;
+    height: 100%;
+}
+
+@media (max-width: 1200px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .charts-grid-row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,125 @@
+.header {
+    height: 64px;
+    position: sticky;
+    top: 0;
+    background-color: var(--bg-body);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--space-lg);
+    z-index: 40;
+    backdrop-filter: blur(8px);
+    background-color: rgba(var(--bg-body-rgb), 0.95);
+    /* Fallback */
+}
+
+[data-theme="dark"] .header {
+    background-color: rgba(5, 5, 5, 0.8);
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    width: 300px;
+    transition: width 0.3s ease, border-color 0.2s;
+}
+
+.search-bar:focus-within {
+    border-color: var(--color-primary);
+    width: 400px;
+}
+
+.search-icon {
+    color: var(--text-secondary);
+    margin-right: var(--space-sm);
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    color: var(--text-primary);
+    width: 100%;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.icon-btn {
+    padding: 8px;
+    border-radius: 50%;
+    color: var(--text-secondary);
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-btn:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.badge {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+    border: 2px solid var(--bg-body);
+}
+
+.profile-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-left: var(--space-md);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: var(--radius-full);
+    transition: background-color 0.2s;
+}
+
+.profile-menu:hover {
+    background-color: var(--bg-hover);
+}
+
+.avatar {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    background-color: var(--bg-card);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border-color);
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 8px;
+    height: 8px;
+    background-color: #10B981;
+    /* Green */
+    border-radius: 50%;
+    border: 2px solid var(--bg-body);
+}
+
+.username {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
