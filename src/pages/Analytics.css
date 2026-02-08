@@ -1,0 +1,49 @@
+.analytics-page {
+    padding-bottom: var(--space-xl);
+}
+
+.analytics-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+}
+
+.chart-col-full {
+    width: 100%;
+}
+
+.chart-col-half {
+    flex: 1;
+    min-width: 300px;
+}
+
+.geo-placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    padding: var(--space-md);
+}
+
+.geo-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.geo-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    background-color: var(--bg-hover);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .chart-col-half {
+        width: 100%;
+        flex: none;
+    }
+}
